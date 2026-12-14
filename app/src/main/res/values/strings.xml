@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">adaptive-ui-example</string>
+    <string name="main_text_button">Test Button</string>
+    <string name="present_description">Подарок</string>
+</resources>
